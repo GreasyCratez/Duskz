@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "duskz",
+  "kind": "instrument",
+  "style": "mono-bass",
+  "family": "Synth",
+  "tags": ["fm", "drone", "looper", "monophonic", "ambient", "pads", "reverb", "delay"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}
